@@ -23,3 +23,8 @@ A lo largo del semestre se buscó desarrollar soluciones computacionales eficien
 
 
 Dentro de cada unidad se encuentran mas carpetas dividiendo los trabajos y practicas de cada unidad, presentados a continuación:
+
+Durante el semestre aprendí desde los usos y funciones mas sencillas para poder programar y encontrar soluciones óptimas a problemas que normalmente requieren más trabajo.
+Aprendí desde declarar una variable hasta como ordenarla y clasificarla para poder usarla en un ciclo repetitivo y me pareció muy interesante lo sencillo y complejo que puede ser todo al mismo tiempo, como cosas tan sencillas pueden ayudar a resolver problemas más complejos.
+
+Mi tema favorito y el cual estuve trabajando más fue el tema de los ciclos, ya que al principio no me quedó del todo claro y comencé a ver mas videos al respecto hasta que se me hizo super sencillo y entretenedlo añadir ciclos a mis codigos para hacerlos mas sencillos y practiicos.
