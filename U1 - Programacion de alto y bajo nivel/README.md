@@ -1,4 +1,4 @@
-# U2- PROGRAMACION DE BAJO Y ALTO NIVEL
+# U1- PROGRAMACION DE BAJO Y ALTO NIVEL
 La computadora solo comprende ceros y unos, pero nosotros programamos en lenguaje human. La unidad trata del puente entre la comunicación programador - computadora.
 
 ## *Temas:*
